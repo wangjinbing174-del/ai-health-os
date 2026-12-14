@@ -1,0 +1,23 @@
+# AI Health OS — Privacy-First .gitignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Private health database, photos, wearable exports & backups
+数据/*.db
+数据/*.db-journal
+数据/*.db-wal
+_备份归档/**
+!_备份归档/.gitkeep
+信息记录/每次饮食照片/**
+!信息记录/每次饮食照片/.gitkeep
+信息记录/手环记录信息/**
+信息记录/健康资料/**

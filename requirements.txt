@@ -1,0 +1,7 @@
+# Core CLI & HTML/Markdown dashboard generation uses Python 3.10+ standard library only.
+
+# Optional: needed for Excel export / legacy Excel migration
+openpyxl>=3.1.0
+
+# Optional: needed only for high-resolution PNG weight charts
+# matplotlib>=3.8.0
